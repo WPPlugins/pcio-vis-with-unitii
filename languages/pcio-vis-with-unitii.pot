@@ -2,34 +2,45 @@
 # This file is distributed under the GPL2.
 msgid ""
 msgstr ""
-"Project-Id-Version: PCIO VIS With Unitii 1.0.0\n"
+"Project-Id-Version: PCIO VIS With Unitii 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pcio-vis-with-unitii\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-13 15:41+0000\n"
+"POT-Creation-Date: 2026-12-15T18:37:59+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: pcio-vis-with-unitii\n"
 
-#: pcio-vis-with-unitii.php
-msgid "https://www.pcio.dk"
-msgstr ""
-
-#: pcio-vis-with-unitii.php
-msgid "https://www.pcio.dk/"
-msgstr ""
-
-#: pcio-vis-with-unitii.php
-msgid "PCIO"
-msgstr ""
-
-#: pcio-vis-with-unitii.php
-msgid "Synchronises volunteers, events and shifts from the Unitii volunteer platform into PCIO VIS Member Event. Volunteers become members of a Vis workgroup with the vis_volunteer capability, and Unitii shifts are shown in the crew list of the matching Vis event."
-msgstr ""
-
+#. Plugin Name of the plugin
 #: pcio-vis-with-unitii.php
 msgid "PCIO VIS With Unitii"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:27 includes/class-pcio-vis-with-unitii-admin.php:28
+#. Plugin URI of the plugin
+#: pcio-vis-with-unitii.php
+msgid "https://www.pcio.dk/"
+msgstr ""
+
+#. Description of the plugin
+#: pcio-vis-with-unitii.php
+msgid "Synchronises volunteers, events and shifts from the Unitii volunteer platform into PCIO VIS Member Event. Volunteers become members of a Vis workgroup with the vis_volunteer capability, and Unitii shifts are shown in the crew list of the matching Vis event."
+msgstr ""
+
+#. Author of the plugin
+#: pcio-vis-with-unitii.php
+msgid "PCIO"
+msgstr ""
+
+#. Author URI of the plugin
+#: pcio-vis-with-unitii.php
+msgid "https://www.pcio.dk"
+msgstr ""
+
+#: includes/class-pcio-vis-with-unitii-admin.php:27
+#: includes/class-pcio-vis-with-unitii-admin.php:28
 msgid "Unitii"
 msgstr ""
 
@@ -145,138 +156,145 @@ msgstr ""
 msgid "Vis mapping"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:250 includes/class-pcio-vis-with-unitii-settings.php:126
+#: includes/class-pcio-vis-with-unitii-admin.php:250
+#: includes/class-pcio-vis-with-unitii-settings.php:126
 msgid "Vis event type"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:253
+#: includes/class-pcio-vis-with-unitii-admin.php:263
 msgid "Unitii shifts are added to the Vis event of this type on the same day."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:257 includes/class-pcio-vis-with-unitii-settings.php:129
+#: includes/class-pcio-vis-with-unitii-admin.php:267
+#: includes/class-pcio-vis-with-unitii-settings.php:129
 msgid "Vis event crew role"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:260
+#: includes/class-pcio-vis-with-unitii-admin.php:270
 msgid "The crew role given to the shifts imported from Unitii."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:264 includes/class-pcio-vis-with-unitii-settings.php:132
+#: includes/class-pcio-vis-with-unitii-admin.php:274
+#: includes/class-pcio-vis-with-unitii-settings.php:132
 msgid "Vis workgroup"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:267
+#: includes/class-pcio-vis-with-unitii-admin.php:277
 msgid "All Unitii volunteers are mapped 1:1 to this workgroup and given the vis_volunteer capability."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:271
+#: includes/class-pcio-vis-with-unitii-admin.php:281
 msgid "Template event ID"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:275
+#: includes/class-pcio-vis-with-unitii-admin.php:285
 msgid "When no Vis event of the selected type exists on a Unitii event day, a new event is created as a copy of this event (title, description, resume, homepage setting, event type and times)."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:279
+#: includes/class-pcio-vis-with-unitii-admin.php:289
 msgid "Save settings"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:294
+#: includes/class-pcio-vis-with-unitii-admin.php:304
 msgid "— Select —"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:314
+#: includes/class-pcio-vis-with-unitii-admin.php:324
 msgid "Title"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:315
+#: includes/class-pcio-vis-with-unitii-admin.php:325
 msgid "Event type"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:316
+#: includes/class-pcio-vis-with-unitii-admin.php:326
 msgid "Start"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:317
+#: includes/class-pcio-vis-with-unitii-admin.php:327
 msgid "End"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:318
+#: includes/class-pcio-vis-with-unitii-admin.php:328
 msgid "Get-in time"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:319
+#: includes/class-pcio-vis-with-unitii-admin.php:329
 msgid "Door opening"
 msgstr ""
 
 #. translators: %d: event id
-#: includes/class-pcio-vis-with-unitii-admin.php:327
+#: includes/class-pcio-vis-with-unitii-admin.php:339
 #, php-format
 msgid "Template event %d"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:354
+#: includes/class-pcio-vis-with-unitii-admin.php:366
 msgid "Email mapping"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:356
+#: includes/class-pcio-vis-with-unitii-admin.php:368
 msgid "Unitii volunteers are matched to Vis members by email address. Add an exception here when a person uses a different email address in Unitii and in Vis."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:363 includes/class-pcio-vis-with-unitii-admin.php:402 includes/class-pcio-vis-with-unitii-admin.php:404
+#: includes/class-pcio-vis-with-unitii-admin.php:375
+#: includes/class-pcio-vis-with-unitii-admin.php:414
+#: includes/class-pcio-vis-with-unitii-admin.php:416
 msgid "Unitii email"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:364 includes/class-pcio-vis-with-unitii-admin.php:407 includes/class-pcio-vis-with-unitii-admin.php:409
+#: includes/class-pcio-vis-with-unitii-admin.php:376
+#: includes/class-pcio-vis-with-unitii-admin.php:419
+#: includes/class-pcio-vis-with-unitii-admin.php:421
 msgid "Vis member email"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:365
+#: includes/class-pcio-vis-with-unitii-admin.php:377
 msgid "Vis member"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:371
+#: includes/class-pcio-vis-with-unitii-admin.php:383
 msgid "No exceptions."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:386
+#: includes/class-pcio-vis-with-unitii-admin.php:398
 msgid "Not found"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:393
+#: includes/class-pcio-vis-with-unitii-admin.php:405
 msgid "Remove"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:414
+#: includes/class-pcio-vis-with-unitii-admin.php:426
 msgid "Add"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:432
+#: includes/class-pcio-vis-with-unitii-admin.php:444
 msgid "Sync status"
 msgstr ""
 
 #. translators: %s: comma-separated list of missing settings
-#: includes/class-pcio-vis-with-unitii-admin.php:438
+#: includes/class-pcio-vis-with-unitii-admin.php:450
 #, php-format
 msgid "Not configured yet. Missing: %s."
 msgstr ""
 
 #. translators: 1: volunteers, 2: events, 3: shifts, 4: volunteer shifts
-#: includes/class-pcio-vis-with-unitii-admin.php:448
+#: includes/class-pcio-vis-with-unitii-admin.php:460
 #, php-format
 msgid "Staged from Unitii: %1$d volunteers, %2$d events, %3$d shifts, %4$d volunteer shifts."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:457
+#: includes/class-pcio-vis-with-unitii-admin.php:469
 msgid "The sync runs as the \"Unitii sync\" job. Enable it, set its frequency or run it now on the Vis Sync page."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii-admin.php:458
+#: includes/class-pcio-vis-with-unitii-admin.php:470
 msgid "Open Vis Sync"
 msgstr ""
 
 #. translators: %s: date and time of the last run
-#: includes/class-pcio-vis-with-unitii-admin.php:465
+#: includes/class-pcio-vis-with-unitii-admin.php:477
 #, php-format
 msgid "Last run: %s"
 msgstr ""
@@ -316,166 +334,167 @@ msgid "Template event"
 msgstr ""
 
 #. translators: 1: period start date, 2: period end date
-#: includes/class-pcio-vis-with-unitii.php:107
+#: includes/class-pcio-vis-with-unitii.php:110
 #, php-format
 msgid "Period %1$s – %2$s"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii.php:128 pcio-vis-with-unitii.php:60 pcio-vis-with-unitii.php:79
+#: includes/class-pcio-vis-with-unitii.php:131
+#: pcio-vis-with-unitii.php:60
+#: pcio-vis-with-unitii.php:79
 msgid "Unitii sync"
 msgstr ""
 
 #. translators: %s: comma-separated list of missing settings
-#: includes/class-pcio-vis-with-unitii.php:163
+#: includes/class-pcio-vis-with-unitii.php:166
 #, php-format
 msgid "Unitii sync is not configured. Missing: %s."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii.php:168
+#: includes/class-pcio-vis-with-unitii.php:171
 msgid "The configured Vis event type no longer exists."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii.php:171
+#: includes/class-pcio-vis-with-unitii.php:174
 msgid "The configured Vis event crew role no longer exists."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii.php:174
+#: includes/class-pcio-vis-with-unitii.php:177
 msgid "The configured Vis workgroup no longer exists."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii.php:178
+#: includes/class-pcio-vis-with-unitii.php:181
 msgid "The configured template event no longer exists."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii.php:181
+#: includes/class-pcio-vis-with-unitii.php:184
 msgid "The template event does not have the configured Vis event type."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii.php:204
+#: includes/class-pcio-vis-with-unitii.php:207
 msgid "Invalid volunteer data structure, item skipped."
 msgstr ""
 
 #. translators: %s: Unitii volunteer id
-#: includes/class-pcio-vis-with-unitii.php:231
+#: includes/class-pcio-vis-with-unitii.php:234
 #, php-format
 msgid "No shifts array for Unitii volunteer %s."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii.php:252
+#: includes/class-pcio-vis-with-unitii.php:255
 msgid "Shift without id skipped."
 msgstr ""
 
 #. translators: %s: Unitii shift id
-#: includes/class-pcio-vis-with-unitii.php:260
+#: includes/class-pcio-vis-with-unitii.php:263
 #, php-format
 msgid "Unitii shift %s has no valid event, skipped."
 msgstr ""
 
 #. translators: %s: Unitii shift id
-#: includes/class-pcio-vis-with-unitii.php:286
+#: includes/class-pcio-vis-with-unitii.php:289
 #, php-format
 msgid "Unitii shift %s has a missing or invalid start/end time."
 msgstr ""
 
 #. translators: 1: volunteer name, 2: email address
-#: includes/class-pcio-vis-with-unitii.php:351
+#: includes/class-pcio-vis-with-unitii.php:354
 #, php-format
 msgid "Unitii volunteer %1$s has an invalid email \"%2$s\"."
 msgstr ""
 
 #. translators: %s: email address
-#: includes/class-pcio-vis-with-unitii.php:389
+#: includes/class-pcio-vis-with-unitii.php:392
 #, php-format
 msgid "Could not create Vis member %s."
 msgstr ""
 
 #. translators: 1: member name, 2: email address
-#: includes/class-pcio-vis-with-unitii.php:399
+#: includes/class-pcio-vis-with-unitii.php:402
 #, php-format
 msgid "Created Vis volunteer %1$s <%2$s>."
 msgstr ""
 
 #. translators: %s: email address
-#: includes/class-pcio-vis-with-unitii.php:453
+#: includes/class-pcio-vis-with-unitii.php:456
 #, php-format
 msgid "Could not update Vis member %s."
 msgstr ""
 
 #. translators: %s: email address
-#: includes/class-pcio-vis-with-unitii.php:484
+#: includes/class-pcio-vis-with-unitii.php:487
 #, php-format
 msgid "No WordPress account for %s; vis_volunteer not granted."
 msgstr ""
 
 #. translators: %s: email address
-#: includes/class-pcio-vis-with-unitii.php:535
+#: includes/class-pcio-vis-with-unitii.php:538
 #, php-format
 msgid "No Vis volunteer with email %s."
 msgstr ""
 
 #. translators: %s: Unitii shift id
-#: includes/class-pcio-vis-with-unitii.php:548
+#: includes/class-pcio-vis-with-unitii.php:551
 #, php-format
 msgid "Unitii shift %s does not start and end on the same day."
 msgstr ""
 
 #. translators: %d: Vis event id
-#: includes/class-pcio-vis-with-unitii.php:594
+#: includes/class-pcio-vis-with-unitii.php:597
 #, php-format
 msgid "Could not create crew shift on Vis event %d."
 msgstr ""
 
 #. translators: %s: date
-#: includes/class-pcio-vis-with-unitii.php:725
+#: includes/class-pcio-vis-with-unitii.php:730
 #, php-format
 msgid "Could not create a Vis event from the template on %s."
 msgstr ""
 
 #. translators: 1: event id, 2: event title, 3: start date and time
-#: includes/class-pcio-vis-with-unitii.php:735
+#: includes/class-pcio-vis-with-unitii.php:740
 #, php-format
 msgid "Created Vis event %1$d \"%2$s\" at %3$s from the template."
 msgstr ""
 
 #. translators: 1: member name, 2: email address
-#: includes/class-pcio-vis-with-unitii.php:776
+#: includes/class-pcio-vis-with-unitii.php:781
 #, php-format
 msgid "Removed %1$s <%2$s> from the workgroup."
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii.php:827
+#: includes/class-pcio-vis-with-unitii.php:832
 msgid "ERROR:"
 msgstr ""
 
 #. translators: 1: API items, 2: new volunteers, 3: new events, 4: new shifts, 5: new volunteer-shifts, 6: deleted volunteers
-#: includes/class-pcio-vis-with-unitii.php:844
+#: includes/class-pcio-vis-with-unitii.php:849
 #, php-format
 msgid "Unitii: %1$d items, %2$d new volunteers, %3$d new events, %4$d new shifts, %5$d new volunteer-shifts, %6$d volunteers deleted."
 msgstr ""
 
 #. translators: 1: created, 2: updated, 3: skipped (no work), 4: new WP accounts, 5: capabilities granted, 6: added to workgroup, 7: removed from workgroup
-#: includes/class-pcio-vis-with-unitii.php:854
+#: includes/class-pcio-vis-with-unitii.php:859
 #, php-format
 msgid "Members: %1$d created, %2$d updated, %3$d skipped (no work done), %4$d WP accounts, %5$d vis_volunteer granted, workgroup +%6$d / -%7$d."
 msgstr ""
 
 #. translators: 1: analysed shifts, 2: events found, 3: events created, 4: crew created, 5: crew updated, 6: crew unchanged, 7: crew deleted
-#: includes/class-pcio-vis-with-unitii.php:865
+#: includes/class-pcio-vis-with-unitii.php:870
 #, php-format
 msgid "Shifts: %1$d analysed, events %2$d found / %3$d created, crew %4$d created / %5$d updated / %6$d OK / %7$d deleted."
 msgstr ""
 
 #. translators: %d: number of errors
-#: includes/class-pcio-vis-with-unitii.php:876
+#: includes/class-pcio-vis-with-unitii.php:881
 #, php-format
 msgid "Errors: %d"
 msgstr ""
 
-#: includes/class-pcio-vis-with-unitii.php:893
+#: includes/class-pcio-vis-with-unitii.php:898
 msgid "… (see the Unitii settings page for the full log)"
 msgstr ""
 
 #: pcio-vis-with-unitii.php:61
 msgid "Imports volunteers, events and shifts from Unitii: updates the Unitii workgroup, grants vis_volunteer, creates missing Vis events from the template and syncs the Unitii shifts into the event crew lists."
 msgstr ""
-
